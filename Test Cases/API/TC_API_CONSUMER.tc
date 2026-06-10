@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_API_CONSUMER</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8649bf2f-65f7-4b68-9a5e-e5b53eb9b7ec</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_KAFKA_CONSUMER</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>60b24f1c-eb36-468e-8a0e-be812095d25b</testCaseGuid>
+</TestCaseEntity>
